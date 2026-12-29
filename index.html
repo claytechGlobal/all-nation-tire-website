@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All Nation Tire Shop LLC | Tires, Rim Repair &amp; Brakes in Brooklyn, NY</title>
+<title>Brooklyn Tire Shop | Tire Repair, Rims &amp; Brakes | All Nation Tire Shop LLC</title>
 <meta name="claude:search" content="A one-page website for a Brooklyn tire shop, with tap-to-call, directions and a quote request form that opens WhatsApp. Dark asphalt and taupe colours with an orange accent and the shop logo and a large illustrated tire in the hero. A looping banner strip scrolls across the page above the contact section. Sections cover an about-us section, passenger and commercial tires, rim repair, brakes, online tire installation, hours and location. Similar to a local auto repair or garage landing page.">
-<meta name="description" content="All Nation Tire Shop in Brooklyn, NY (East New York / Brownsville). Tires, flat repair from $10, cracked and bent rim repair, rim straightening, brake pads and rotors, oil changes, and commercial truck and heavy equipment tires. Walk-ins welcome, open holidays. Call 929-216-1463.">
+<meta name="description" content="All Nation Tire Shop LLC is a Brooklyn tire shop for flat tire repair from $10, new and used tires, rim repair, rim straightening, brakes and commercial tire service. Walk-ins welcome, open daily 8 AM-7 PM, including holidays. Visit 460 Mother Gaston Blvd or call 929-216-1463.">
+<meta name="keywords" content="Brooklyn tire shop, tire repair Brooklyn, flat tire repair Brooklyn, tire shop near me, rim repair Brooklyn, rim straightening Brooklyn, brake repair Brooklyn, commercial truck tires Brooklyn, tires bought online installation, East New York tire shop, Brownsville tire shop">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="geo.region" content="US-NY">
+<meta name="geo.placename" content="Brooklyn, New York">
 <link rel="canonical" href="https://allnationtireshopllc.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="All Nation Tire Shop LLC, Brooklyn NY">
 <meta property="og:description" content="Durable tires, quick service, best prices. Walk-ins welcome, open holidays. 460 Mother Gaston Blvd, Brooklyn. 929-216-1463.">
 <meta property="og:url" content="https://allnationtireshopllc.com/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="All Nation Tire Shop LLC">
 <meta name="theme-color" content="#1c1a17">
 <link rel="icon" type="image/webp" href="images/logo-sm.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,11 +26,18 @@
 {
   "@context": "https://schema.org",
   "@type": "TireShop",
+  "@id": "https://allnationtireshopllc.com/#business",
   "name": "All Nation Tire Shop LLC",
   "slogan": "Durable Tires, Quick Service, Best Prices",
   "url": "https://allnationtireshopllc.com/",
+  "logo": "https://allnationtireshopllc.com/images/logo.webp",
+  "image": "https://allnationtireshopllc.com/images/hero-poster.jpg",
   "telephone": "+1-929-216-1463",
   "priceRange": "$",
+  "hasMap": "https://www.google.com/maps?cid=7663906705808099118",
+  "sameAs": [
+    "https://www.google.com/maps?cid=7663906705808099118"
+  ],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "460 Mother Gaston Blvd",
@@ -48,6 +61,68 @@
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Oil change"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Installation of tires bought online"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Commercial truck and heavy equipment tire repair"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does flat tire repair cost in Brooklyn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Flat tire repairs at All Nation Tire Shop start from $10. The final price depends on the puncture and tire condition, and we confirm the estimate before repair begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an appointment for tire service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No appointment is needed. Walk-ins are welcome Monday through Sunday from 8:00 AM to 7:00 PM, including holidays."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you install tires purchased online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Ship your tires to 460 Mother Gaston Blvd, Brooklyn, NY 11212, call ahead, then bring the vehicle for mounting and balancing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What rim and wheel repair services do you offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We repair cracked and bent rims, straighten curved rims and offer custom rim painting. Service suitability depends on the rim's damage and condition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you service commercial trucks or heavy equipment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We provide commercial truck, tractor-trailer, backhoe and heavy equipment tire repair, mounting, balancing and related tire services."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://allnationtireshopllc.com/"
+    }
   ]
 }
 </script>
@@ -151,6 +226,18 @@ section{padding:80px 0}
 .svc article.wide .ic{background:var(--accent)}
 @media(max-width:760px){.svc{grid-template-columns:1fr}.svc article.wide .cols{columns:1}}
 
+/* local answers and FAQ */
+.faq{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:40px;align-items:start}
+.faq-list{display:grid;gap:12px}
+.faq details{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:0 18px}
+.faq summary{cursor:pointer;font-weight:600;padding:17px 0}
+.faq details p{margin:0;padding:0 0 18px;color:var(--mute)}
+.local-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.local-links a{border:1px solid var(--line);border-radius:999px;padding:7px 12px;text-decoration:none;font-size:14px}
+.local-links a:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:820px){.faq-grid{grid-template-columns:1fr}}
+
 /* online */
 .online{background:var(--asph2);color:#f3ece2}
 .online .sub{color:#c9bfb2}
@@ -247,8 +334,8 @@ footer.site b{color:#fff}
   <div class="wrap">
     <div>
       <div class="open"><i class="dot" id="dot"></i><span id="status">Open 8:00 AM to 7:00 PM</span></div>
-      <h1>Durable tires. Quick service. Best prices.</h1>
-      <p class="lead">Brooklyn's tire, rim and brake shop for cars, trucks and heavy equipment. Walk in, no appointment needed. Most jobs done in as little as 15 minutes.</p>
+      <h1>Brooklyn tire shop for tire repair, rims &amp; brakes</h1>
+      <p class="lead">All Nation Tire Shop LLC provides durable tire repair, new and used tires, rim straightening, brake service and commercial truck tire help in Brooklyn. Walk in, no appointment needed. Most jobs are done in as little as 15 minutes.</p>
       <div class="ctas">
         <a class="btn p" href="tel:+19292161463"><svg><use href="#i-phone"/></svg>Call 929-216-1463</a>
         <a class="btn g" href="https://www.google.com/maps/dir/?api=1&amp;destination=460+Mother+Gaston+Blvd+Brooklyn+NY+11212" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Get directions</a>
@@ -274,9 +361,9 @@ footer.site b{color:#fff}
     <div>
       <p class="kicker">About us</p>
       <h2>Things To Know About Us</h2>
-      <p>At All Nation Tire Shop LLC, we offer a wide selection of high-quality passenger vehicle tires designed to enhance safety and performance.</p>
-      <p>Our team is dedicated to helping you find the perfect fit for your car, commercial truck or heavy equipment vehicle, ensuring a reliable driving experience.</p>
-      <p>We prioritize customer satisfaction and provide expert advice for all your tire needs.</p>
+      <p>At All Nation Tire Shop LLC, we offer a wide selection of high-quality passenger vehicle tires and local flat tire repair designed to improve safety and performance.</p>
+      <p>Our Brooklyn tire technicians help with the right tire size for cars, commercial trucks and heavy equipment. We serve drivers in East New York, Brownsville, Crown Heights, Bedford-Stuyvesant and nearby neighborhoods.</p>
+      <p>We prioritize customer satisfaction with clear estimates, walk-in availability and expert advice for everyday, commercial and online-purchased tire needs.</p>
       <div class="ctas"><a class="btn p" href="tel:+19292161463"><svg><use href="#i-phone"/></svg>Talk to our team</a><a class="btn g" href="#services">See our services</a></div>
     </div>
   </div>
@@ -285,8 +372,8 @@ footer.site b{color:#fff}
 <section id="services">
   <div class="wrap">
     <p class="kicker">What we do</p>
-    <h2>Tires, rims and brakes, done right the first time</h2>
-    <p class="sub">From a flat on your daily driver to a blown tire on a tractor-trailer or backhoe, we have the tools and the stock to get you rolling again.</p>
+    <h2>Brooklyn tire repair, rims and brake services</h2>
+    <p class="sub">From flat tire repair and tire balancing to cracked rim repair, brake pads and commercial tire service, we help drivers and fleet vehicles get rolling again.</p>
     <div class="svc">
       <article><img src="images/flat-repair.jpg" alt="Mechanic plugging a puncture in a tire tread" loading="lazy" width="800" height="410"><div class="body"><h3>Flat tire repair</h3><ul><li>Plugging, sealing and patching <span class="price">from $10</span></li><li>Most flats fixed in as little as 15 minutes</li><li>Walk in, no appointment needed</li></ul></div></article>
       <article><img src="images/passenger-tires.jpg" alt="Racks of new passenger tires next to a tire changing machine" loading="lazy" width="800" height="410"><div class="body"><h3>Passenger tires</h3><ul><li>New tires, with help choosing the right size and fit</li><li>Tire mounting and high-speed balancing</li><li>Out-of-stock tires pre-ordered with a 50% deposit</li><li>Tires bought online installed (<a href="#online">how it works</a>)</li></ul></div></article>
@@ -351,6 +438,44 @@ footer.site b{color:#fff}
   </div>
 </section>
 
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="kicker">Local answers</p>
+      <h2>Frequently asked questions</h2>
+      <p class="sub">Quick answers about tire repair, rim service and online tire installation in Brooklyn.</p>
+      <nav class="local-links" aria-label="Service area links">
+        <a href="#services">Tire services</a>
+        <a href="#online">Online tire installation</a>
+        <a href="#visit">Brooklyn location</a>
+        <a href="https://www.google.com/maps?cid=7663906705808099118" target="_blank" rel="noopener">Google Business Profile</a>
+      </nav>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>How much does flat tire repair cost in Brooklyn?</summary>
+        <p>Flat tire repairs at All Nation Tire Shop start from $10. The final price depends on the puncture and tire condition, and we confirm the estimate before repair begins.</p>
+      </details>
+      <details>
+        <summary>Do I need an appointment for tire service?</summary>
+        <p>No appointment is needed. Walk-ins are welcome Monday through Sunday from 8:00 AM to 7:00 PM, including holidays.</p>
+      </details>
+      <details>
+        <summary>Can you install tires purchased online?</summary>
+        <p>Yes. Ship your tires to 460 Mother Gaston Blvd, Brooklyn, NY 11212, call ahead, then bring the vehicle for mounting and balancing.</p>
+      </details>
+      <details>
+        <summary>What rim and wheel repair services do you offer?</summary>
+        <p>We repair cracked and bent rims, straighten curved rims and offer custom rim painting. Service suitability depends on the rim's damage and condition.</p>
+      </details>
+      <details>
+        <summary>Do you service commercial trucks or heavy equipment?</summary>
+        <p>Yes. We provide commercial truck, tractor-trailer, backhoe and heavy equipment tire repair, mounting, balancing and related tire services.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <div class="marquee" aria-label="All Nation Tire Shop banners">
   <div class="track">
     <img src="images/banner-1.jpg" width="1600" height="533" alt="All Nation Tire Shop LLC banner: new and used tires, tire repair, balancing, rotation, oil change, brakes. 929-216-1463, 460 Mother Gaston Blvd, Brooklyn, NY 11212, open 8 AM to 7 PM and on holidays">
@@ -368,7 +493,7 @@ footer.site b{color:#fff}
       <div class="panel">
         <img class="plogo" src="images/logo.webp" width="640" height="321" alt="All Nation Tire Shop LLC logo" loading="lazy">
         <h3>Hours &amp; location</h3>
-        <a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=460+Mother+Gaston+Blvd+Brooklyn+NY+11212" target="_blank" rel="noopener" aria-label="Open directions in Google Maps">
+        <a class="map" href="https://www.google.com/maps?cid=7663906705808099118" target="_blank" rel="noopener" aria-label="View All Nation Tire Shop on Google Maps">
           <svg viewBox="0 0 600 260" role="img" aria-label="Map pin at 460 Mother Gaston Boulevard">
             <rect width="600" height="260" fill="#2e2a25"/>
             <g stroke="#3d3831" stroke-width="18"><path d="M0 70h600M0 190h600M120 0v260M420 0v260"/></g>
@@ -381,7 +506,7 @@ footer.site b{color:#fff}
           </svg>
         </a>
         <dl>
-          <dt>Address</dt><dd>460 Mother Gaston Blvd<br>Brooklyn, NY 11212</dd>
+          <dt>Address</dt><dd><a href="https://www.google.com/maps?cid=7663906705808099118" target="_blank" rel="noopener">460 Mother Gaston Blvd<br>Brooklyn, NY 11212</a></dd>
           <dt>Hours</dt><dd>8:00 AM to 7:00 PM<br><span style="font-weight:400;color:var(--sand)">Open on holidays</span></dd>
           <dt>Phone</dt><dd><a href="tel:+19292161463">929-216-1463</a></dd>
           <dt>WhatsApp</dt><dd><a href="https://wa.me/19292161463" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
